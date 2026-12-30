@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluffy Cat – Mobile Arcade Game</title>
+  <style>
+    :root {
+      --cream: #FFFAF0;
+      --card: #FFFFFF;
+      --brown: #5C3016;
+      --brown-soft: #70523A;
+      --gold: #FFC426;
+      --gold-ink: #4A2610;
+      --orange: #FF9230;
+      --sky-top: #74C4FF;
+      --sky-bottom: #CBEBFF;
+      --border: #E5D4BE;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 16px 48px;
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 38%, var(--cream) 38%, var(--cream) 100%);
+      color: var(--brown-soft);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding-top: 40px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 3px solid var(--brown);
+      border-radius: 26px;
+      padding: 36px 24px 30px;
+      text-align: center;
+      box-shadow: 0 8px 0 rgba(92, 48, 22, 0.14);
+      margin-bottom: 24px;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--gold-ink);
+      border: 2px solid var(--brown);
+      border-radius: 999px;
+      padding: 5px 15px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2.6rem;
+      line-height: 1.1;
+      color: var(--orange);
+      text-shadow:
+        -2px -2px 0 var(--brown),
+         2px -2px 0 var(--brown),
+        -2px  2px 0 var(--brown),
+         2px  2px 0 var(--brown),
+         0px  4px 0 rgba(92, 48, 22, 0.25);
+    }
+
+    .tagline {
+      margin: 0 auto 22px;
+      max-width: 520px;
+      font-size: 1.08rem;
+      color: var(--brown-soft);
+      font-weight: 500;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid var(--brown);
+      transition: transform 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--gold-ink);
+    }
+
+    .btn-secondary {
+      background: var(--cream);
+      color: var(--brown);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .feature-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(92, 48, 22, 0.06);
+    }
+
+    .feature-card h2 {
+      margin: 0 0 6px;
+      font-size: 1.12rem;
+      color: var(--brown);
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .info-box {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(92, 48, 22, 0.06);
+    }
+
+    .info-box h2 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+      color: var(--brown);
+    }
+
+    .info-box p {
+      margin: 0 0 8px;
+      font-size: 0.96rem;
+    }
+
+    .info-box a {
+      color: #1B68A8;
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.88rem;
+      color: var(--brown-soft);
+    }
+
+    footer a {
+      color: var(--brown);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .features {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 2.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <span class="pill">Android Game</span>
+      <h1>Fluffy Cat</h1>
+      <p class="tagline">
+        Fly, spin, collect golden fish &amp; bacon shields, and battle six mischievous bosses
+        to win back Fluffy Cat's stolen cream and cat bed!
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="./privacy-policy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="mailto:trumpdefenseeurope@gmail.com">Contact Support</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <h2>Cartoon Story Cutscenes</h2>
+        <p>
+          Follow Fluffy Cat's journey with animated intro, boss defeat, and heartwarming finale cutscenes.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>6 Bosses &amp; Multi-Boss Battles</h2>
+        <p>
+          Take on solo showdowns, duo battles, trio fights, and an epic all-six finale with mixed themed barriers.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>"My Cat" Customizer (100% Offline)</h2>
+        <p>
+          Personalize your hero cat with coat patterns, colors, accessories, or sample fur colors from a photo right on your device.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h2>11 Languages &amp; Voice-Overs</h2>
+        <p>
+          Play in English, German, French, Spanish, Portuguese, Italian, Dutch, Ukrainian, Hindi, Japanese, and Chinese.
+        </p>
+      </div>
+    </section>
+
+    <section class="info-box">
+      <h2>Developer &amp; Support</h2>
+      <p>
+        Created by <strong>Peter McGregor</strong>. No account required, family-friendly controls,
+        and transparent privacy protections for all ages.
+      </p>
+      <p>
+        Support Email: <a href="mailto:trumpdefenseeurope@gmail.com">trumpdefenseeurope@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        &nbsp;&bull;&nbsp;
+        &copy; 2026 Peter McGregor
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
